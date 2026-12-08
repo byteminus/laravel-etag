@@ -1,0 +1,13 @@
+[package]
+name = "laravel-etag"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Conditional GET and HEAD responses for Laravel Rust and Axum"
+repository = "https://github.com/byteminus/laravel-etag"
+readme = "README.md"
+categories = ["web-programming::http-server"]
+keywords = ["laravel", "axum", "etag", "http", "cache"]
+
+[dependencies]
+http = "1"
