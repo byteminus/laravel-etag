@@ -10,7 +10,7 @@ Add the tagged GitHub source to your application's `Cargo.toml`.
 
 ```toml
 [dependencies]
-laravel-etag = { git = "https://github.com/byteminus/laravel-etag.git", tag = "v0.1.0" }
+laravel-etag = { git = "https://github.com/byteminus/laravel-etag.git", tag = "v1.0.0" }
 ```
 
 ## Laravel Rust
@@ -59,3 +59,6 @@ cargo test --all-targets
 ```
 
 [MIT license](LICENSE). Independent community package.
+
+
+See the package documentation for Laravel Rust integration. This release documents compatibility with the Laravel Rust 0.2 API.
